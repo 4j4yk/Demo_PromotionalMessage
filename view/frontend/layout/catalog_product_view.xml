@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<!--
+    /**
+     * @version 1.0.0
+     * @author Ajay Khampariya
+     * @package Demo
+     */
+-->
+<page xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:noNamespaceSchemaLocation="urn:magento:framework:View/Layout/etc/page_configuration.xsd">
+    <body>
+        <!-- adds new phtml to render promo msg before add to cart button -->
+        <referenceContainer name="product.info.form.content">
+            <block name="product.promo.message" template="Demo_PromotionalMessage::promotional-message.phtml" before="product.info.addtocart">
+                <arguments>
+                    <argument name="view_model" xsi:type="object">Demo\PromotionalMessage\ViewModel\Message</argument>
+                </arguments>
+            </block>
+        </referenceContainer>
+    </body>
+</page>

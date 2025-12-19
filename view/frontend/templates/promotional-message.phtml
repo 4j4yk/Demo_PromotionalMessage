@@ -1,0 +1,13 @@
+<?php
+/**
+ * new template to render promo msg on pdp
+ * @var \Magento\Framework\View\Element\Template $block
+ * @var \Demo\PromotionalMessage\ViewModel\Message $viewModel
+ */
+$viewModel = $block->getViewModel();
+?>
+<?php if ($viewModel->getMessage()): ?>
+    <div class="promo-message" style="color: green">
+        <strong><?= $block->escapeHtml($viewModel->getMessage()) ?></strong>
+    </div>
+<?php endif; ?>

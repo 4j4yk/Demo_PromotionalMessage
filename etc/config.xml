@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Store:etc/config.xsd">
+<!-- default config supplied for quick testing on first install,encouraged to be updated from admin config soon after -->
+    <default>
+        <sales>
+            <promo_message>
+                <enabled>1</enabled>
+                <attribute_code>special_promo</attribute_code>
+                <default_message>You may qualify for a special price, call us to verify eligibility.</default_message>
+            </promo_message>
+        </sales>
+    </default>
+</config>
