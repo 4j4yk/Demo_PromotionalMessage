@@ -42,6 +42,10 @@ The patch is applied once. If you wonder why it's not working, two reasons -
 * patch_list already has an entry
 * attribute already exists
 
-# Screenshots
+# Screenshots/Demo
+
+![demo](demo.gif)
+
+
 
 
